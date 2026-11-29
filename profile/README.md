@@ -1,4 +1,4 @@
-# LOGOS - LOra Gossip Oscillator Sync
+# LOGOS - LOra Gossip OScillator
 
 LOGOS is a decentralized, distributed system: nodes agree over LoRa radio on a common **rate** and **phase** of a shared oscillator, and each node turns it into its own output. There is **no master**: every node runs the same firmware and broadcasts its own state together with the state of every other node it knows of, so the network forms a mesh and every node computes the same consensus.
 
