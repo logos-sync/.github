@@ -1,14 +1,15 @@
 # LOGOS - LOra Gossip OScillator
 
-LOGOS is a decentralized, distributed system: nodes agree over LoRa radio on a common **rate** and **phase** of a shared oscillator, and each node turns it into its own output. There is **no master**: every node runs the same firmware and broadcasts its own state together with the state of every other node it knows of, so the network forms a mesh and every node computes the same consensus.
+*In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.*
 
-Nodes **never send a timestamp**: they agree on how fast the oscillator runs and where it is in its cycle, not on what time it is. A node can join at any time and the whole network adapts to it; an isolated node keeps running at its own rate and locks in again when it is back.
+LOGOS is a decentralized, distributed system: nodes agree over LoRa radio on a common **rate** and **phase** of a shared oscillator, and each node turns it into its own output. There is no master: every node runs the same firmware and broadcasts its own state together with the state of every other node it knows of, so the network forms a mesh and every node computes the same consensus.
+Nodes never send a timestamp: they agree on how fast the oscillator runs and where it is in its cycle. A node can join at any time and the whole network adapts to it; an isolated node keeps running at its own rate and locks in again when it is back.
 
-**[Try it in your browser](https://logos-sync.github.io/logos-configurator/)**: the network simulator runs the real consensus code, compiled to WebAssembly.
+**[DEMO](https://logos-sync.github.io/logos-configurator/)**: the network simulator runs the real consensus code, compiled to WebAssembly.
 
 ## Planned interfaces
 
-- **Motion:** up to 6 step/dir axes; drives over Modbus RTU and CANopen (CiA 402)
+- **Motion:** up to 6 step/dir axes; drives over Modbus RTU and CANopen
 - **Music:** MIDI clock over USB, BLE and DIN; Ableton Link
 - **Media and show control:** OSC over Wi-Fi or Ethernet, for media servers and video players
 - **Light:** DMX512, Art-Net / sACN, addressable LEDs, a strobe locked to the motor phase
